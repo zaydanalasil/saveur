@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saveur — Modern Nigerian Dining in Jabi, Abuja</title>
+  <meta name="description" content="Suya-spiced grills, slow-cooked classics and a view of Jabi Lake. See the menu, check opening hours and reserve a table on WhatsApp.">
+  <meta name="theme-color" content="#722F37">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Saveur — Modern Nigerian Dining in Jabi, Abuja">
+  <meta property="og:description" content="Suya-spiced grills, slow-cooked classics and a view of Jabi Lake. See the menu, check opening hours and reserve a table on WhatsApp.">
+  <meta property="og:image" content="assets/img/hero.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23722F37'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23FFF8F0' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ SITE HEADER ============ -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="wordmark" href="#top">Saveur</a>
+      <nav class="site-nav" id="siteNav" aria-label="Main">
+        <ul class="site-nav__list">
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#visit">Visit</a></li>
+          <li class="site-nav__cta"><a class="btn btn--primary btn--small" href="https://wa.me/2348000000000?text=Hello%20Saveur%2C%20I%27d%20like%20to%20reserve%20a%20table.%0AName%3A%20%0ADate%3A%20%0ATime%3A%20%0AGuests%3A%20" target="_blank" rel="noopener">Reserve a Table</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu">
+        <span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span><span class="nav-toggle__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-label="Welcome to Saveur">
+      <div class="container hero__content">
+        <p class="eyebrow eyebrow--gold">Jabi Lake &middot; Abuja</p>
+        <h1 class="hero__title">Saveur</h1>
+        <p class="hero__tagline">Authentic flavors, unforgettable moments.</p>
+        <p class="hero__support">Modern Nigerian cooking, open fire, and a table waiting by the lake.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="https://wa.me/2348000000000?text=Hello%20Saveur%2C%20I%27d%20like%20to%20reserve%20a%20table.%0AName%3A%20%0ADate%3A%20%0ATime%3A%20%0AGuests%3A%20" target="_blank" rel="noopener">Reserve a Table</a>
+          <a class="btn btn--ghost" href="#menu">View Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OUR STORY ============ -->
+    <section class="section about reveal" id="about">
+      <div class="container about__grid">
+        <div class="about__media">
+          <img src="assets/img/about.jpg" alt="Dining room with warm pendant lighting and set wooden tables" width="1000" height="667" loading="lazy">
+        </div>
+        <div class="about__text">
+          <p class="eyebrow">Our Story</p>
+          <h2>Cooking we grew up on, plated the way we dream it.</h2>
+          <div class="rule" aria-hidden="true"></div>
+          <p>Saveur started with a simple argument in a family kitchen: that Nigerian food doesn't need to be dressed up as something else to sit on a fine table. It needs good fire, patient stock, and respect. We opened our doors in Jabi with a charcoal grill, a pot of slow-simmered obe ata, and that argument still going.</p>
+          <p>The menu changes with the market — what's good at Wuse that morning decides the specials by evening. What never changes: everything is made in this kitchen, from the suya spice we grind weekly to the sorbet we churn each afternoon.</p>
+          <blockquote class="about__quote">
+            <p>&ldquo;Season with confidence. Serve with warmth. Everything else is noise.&rdquo;</p>
+            <cite>— Head Chef</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="section section--white menu reveal" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">The Menu</p>
+          <h2>What the fire is cooking</h2>
+          <div class="rule rule--center" aria-hidden="true"></div>
+          <p class="section-head__note">Prices include VAT. The menu follows the market, so a dish may occasionally rest.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Menu categories">
+          <button class="tabs__tab" role="tab" id="tab-starters" aria-controls="panel-starters" aria-selected="true">Starters</button>
+          <button class="tabs__tab" role="tab" id="tab-mains" aria-controls="panel-mains" aria-selected="false" tabindex="-1">Mains</button>
+          <button class="tabs__tab" role="tab" id="tab-desserts" aria-controls="panel-desserts" aria-selected="false" tabindex="-1">Desserts</button>
+          <button class="tabs__tab" role="tab" id="tab-drinks" aria-controls="panel-drinks" aria-selected="false" tabindex="-1">Drinks</button>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="panel-starters" aria-labelledby="tab-starters" tabindex="0">
+          <ul class="menu-grid">
+            <li class="menu-item"><div class="menu-item__head"><h3>Suya Beef Skewers</h3><span class="menu-item__price">₦7,500</span></div><p>Aged sirloin, house yaji, pickled onions.</p></li>
+            <li class="menu-item"><div class="menu-item__head"><h3>Peppered Snails</h3><span class="menu-item__price">₦9,000</span></div><p>Charred bird's-eye sauce, garlic butter.</p></li>
+            <li class="menu-item"><div class="menu-item__head"><h3>Plantain &amp; Ewa Agoyin Crostini</h3><span class="menu-item__price">₦5,500</span></div><p>Smoked pepper beans on grilled plantain.</p></li>
+            <li class="menu-item"><div class="menu-item__head"><h3>Grilled Tiger Prawns</h3><span class="menu-item__price">₦11,000</span></div><p>Lime and scotch-bonnet glaze.</p></li>
+            <li class="menu-item"><div class="menu-item__head"><h3>Hibiscus-Cured Salmon</h3><span class="menu-item__price">₦10,500</span></div><p>Zobo cure, mustard cream, rye crisp.</p></li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-mains" aria-labelledby="tab-mains" tabindex="0" hidden>
+          <ul class="menu-grid">
+            <li class="menu-item"><div class="menu-item__head"><h3>Smoked Jollof with Grilled Chicken</h3><span class="menu-item__price">₦14,500</span></div><p>Firewood-smoked rice, half spring chicken.</p></li>
+            <li class="menu-item"><div class="menu-item__head"><h3>Braised Short Rib</h3><span class="menu-item__price">₦22,000</span></div><p>Obe ata reduction, pounded-yam pur&eacute;e.</p></li>
+            <li class="menu-item"><div class="menu-item__head"><h3>Whole Grilled Croaker</h3><span class="menu-item__price">₦18,500</span></div><p>Ata dindin, kale and ugu salad.</p></li>
+            <li class="menu-item"><div class="menu-item__head"><h3>Egusi Ravioli</h3><span class="menu-item__price">₦13,000</span></div><p>Spinach pasta, bitterleaf butter.</p></li>
+            <li class="menu-item"><div class="menu-item__head"><h3>Native Rice &amp; Smoked Duck</h3><span class="menu-item__price">₦19,500</span></div><p>Ofada, scent-leaf oil, crackling.</p></li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-desserts" aria-labelledby="tab-desserts" tabindex="0" hidden>
+          <ul class="menu-grid">
+            <li class="menu-item"><div class="menu-item__head"><h3>Agbalumo Sorbet</h3><span class="menu-item__price">₦4,500</span></div><p>African star apple, candied ginger.</p></li>
+            <li class="menu-item"><div class="menu-item__head"><h3>Chin Chin Cheesecake</h3><span class="menu-item__price">₦6,000</span></div><p>Baked vanilla, chin chin crumb.</p></li>
+            <li class="menu-item"><div class="menu-item__head"><h3>Dark Chocolate &amp; Kuli Kuli Tart</h3><span class="menu-item__price">₦6,500</span></div><p>Groundnut praline.</p></li>
+            <li class="menu-item"><div class="menu-item__head"><h3>Coconut Rice Pudding</h3><span class="menu-item__price">₦5,000</span></div><p>Toasted coconut, mango.</p></li>
+            <li class="menu-item"><div class="menu-item__head"><h3>Puff Puff, Three Ways</h3><span class="menu-item__price">₦4,000</span></div><p>Cinnamon sugar, chocolate, zobo syrup.</p></li>
+          </ul>
+        </div>
+        <div class="tabpanel" role="tabpanel" id="panel-drinks" aria-labelledby="tab-drinks" tabindex="0" hidden>
+          <ul class="menu-grid">
+            <li class="menu-item"><div class="menu-item__head"><h3>Zobo Spritz</h3><span class="menu-item__price">₦3,500</span></div><p>Hibiscus, ginger, citrus, sparkling water.</p></li>
+            <li class="menu-item"><div class="menu-item__head"><h3>Tamarind Old Fashioned (0%)</h3><span class="menu-item__price">₦5,000</span></div><p>Tamarind, bitters, smoked orange.</p></li>
+            <li class="menu-item"><div class="menu-item__head"><h3>Fresh Pressed Juice</h3><span class="menu-item__price">₦3,000</span></div><p>Pineapple-mint or watermelon.</p></li>
+            <li class="menu-item"><div class="menu-item__head"><h3>Chapman</h3><span class="menu-item__price">₦3,500</span></div><p>The classic, properly made.</p></li>
+            <li class="menu-item"><div class="menu-item__head"><h3>House Wine (glass)</h3><span class="menu-item__price">₦6,000</span></div><p>Red or white.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="section gallery reveal" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Gallery</p>
+          <h2>The room, the fire, the plates</h2>
+          <div class="rule rule--center" aria-hidden="true"></div>
+        </div>
+        <div class="gallery__grid">
+          <button class="gallery__item" type="button"><img src="assets/img/g1-suya.jpg" alt="Suya beef skewers served with sliced red onions and tomatoes" width="700" height="1050" loading="lazy"></button>
+          <button class="gallery__item" type="button"><img src="assets/img/g2-table.jpg" alt="Corner table set for two in warm evening light" width="800" height="534" loading="lazy"></button>
+          <button class="gallery__item" type="button"><img src="assets/img/g3-fish.jpg" alt="Whole grilled fish topped with peppers and onions" width="600" height="767" loading="lazy"></button>
+          <button class="gallery__item" type="button"><img src="assets/img/g4-chef.jpg" alt="Chef adding the finishing touches to a plate at the pass" width="800" height="1231" loading="lazy"></button>
+          <button class="gallery__item" type="button"><img src="assets/img/g5-drink.jpg" alt="House cocktails lined up on the bar" width="800" height="485" loading="lazy"></button>
+          <button class="gallery__item" type="button"><img src="assets/img/g6-jollof.jpg" alt="Pot of smoked jollof rice with a wooden serving spoon" width="800" height="1200" loading="lazy"></button>
+          <button class="gallery__item" type="button"><img src="assets/img/g7-dish.jpg" alt="Freshly plated seasonal dish from the kitchen" width="800" height="800" loading="lazy"></button>
+          <button class="gallery__item" type="button"><img src="assets/img/g8-dessert.jpg" alt="Chilled dessert served in a tall glass" width="800" height="1423" loading="lazy"></button>
+          <button class="gallery__item" type="button"><img src="assets/img/g9-grill.jpg" alt="Flame-grilled meat fresh off the charcoal grill" width="800" height="534" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="section section--white reviews reveal" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Reviews</p>
+          <h2>Word from our tables</h2>
+          <div class="rule rule--center" aria-hidden="true"></div>
+        </div>
+        <div class="carousel" aria-roledescription="carousel" aria-label="Guest reviews">
+          <div class="carousel__track" id="reviewTrack">
+            <figure class="review">
+              <p class="review__stars" aria-hidden="true">★★★★★</p><span class="visually-hidden">Rated 5 out of 5 stars.</span>
+              <blockquote><p>The smoked jollof is the realest thing I've eaten in Abuja this year. We booked again before we left the table.</p></blockquote>
+              <figcaption><strong>Amina O.</strong><span>Dinner with friends</span></figcaption>
+            </figure>
+            <figure class="review">
+              <p class="review__stars" aria-hidden="true">★★★★★</p><span class="visually-hidden">Rated 5 out of 5 stars.</span>
+              <blockquote><p>Brought my parents for their anniversary. Quiet enough to talk, and the short rib fell apart like it was tired.</p></blockquote>
+              <figcaption><strong>Chukwuemeka N.</strong><span>Family dinner</span></figcaption>
+            </figure>
+            <figure class="review">
+              <p class="review__stars" aria-hidden="true">★★★★★</p><span class="visually-hidden">Rated 5 out of 5 stars.</span>
+              <blockquote><p>I came for a work lunch and stayed an extra hour. The zobo spritz alone is worth the trip to Jabi.</p></blockquote>
+              <figcaption><strong>Tolu A.</strong><span>Business lunch</span></figcaption>
+            </figure>
+            <figure class="review">
+              <p class="review__stars" aria-hidden="true">★★★★★</p><span class="visually-hidden">Rated 5 out of 5 stars.</span>
+              <blockquote><p>Ordered takeaway on WhatsApp — ready in twenty minutes, packed properly, croaker still crisp at home.</p></blockquote>
+              <figcaption><strong>Hadiza B.</strong><span>Takeaway order</span></figcaption>
+            </figure>
+          </div>
+          <div class="carousel__controls">
+            <button class="carousel__btn" id="reviewPrev" aria-label="Previous reviews">&#8249;</button>
+            <div class="carousel__dots" id="reviewDots"></div>
+            <button class="carousel__btn" id="reviewNext" aria-label="Next reviews">&#8250;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VISIT ============ -->
+    <section class="section visit reveal" id="visit">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Visit</p>
+          <h2>Find us by the lake</h2>
+          <div class="rule rule--center" aria-hidden="true"></div>
+        </div>
+        <div class="visit__grid">
+          <div class="visit__info">
+            <h3>Saveur</h3>
+            <address>14 Lakeview Crescent,<br>Jabi District, Abuja, FCT</address>
+            <p class="visit__links">
+              <a class="btn btn--primary btn--small" href="https://www.google.com/maps/dir/?api=1&amp;destination=Jabi+Lake%2C+Abuja" target="_blank" rel="noopener">Get Directions</a>
+              <a class="btn btn--whatsapp btn--small" href="https://wa.me/2348000000000?text=Hello%20Saveur%2C%20I%27d%20like%20to%20place%20a%20takeaway%20order." target="_blank" rel="noopener">Order on WhatsApp</a>
+            </p>
+            <p class="visit__phone">Call us: <a href="tel:+2348000000000">+234 800 000 0000</a></p>
+            <table class="hours">
+              <caption>Opening hours — kitchen closes 45 minutes before we do.</caption>
+              <tbody>
+                <tr><th scope="row">Monday – Thursday</th><td>12:00 – 22:00</td></tr>
+                <tr><th scope="row">Friday</th><td>12:00 – 23:00</td></tr>
+                <tr><th scope="row">Saturday</th><td>11:00 – 23:00</td></tr>
+                <tr><th scope="row">Sunday</th><td>11:00 – 21:00</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="visit__map">
+            <iframe src="https://www.google.com/maps?q=Jabi%20Lake%2C%20Abuja&amp;output=embed" title="Map showing the location of Saveur near Jabi Lake, Abuja" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div>
+        <p class="wordmark wordmark--footer">Saveur</p>
+        <p class="site-footer__desc">Modern Nigerian dining by Jabi Lake. Open seven days a week.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="site-footer__nav">
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+      </nav>
+      <div class="site-footer__social">
+        <a href="#" aria-label="Saveur on Instagram (placeholder link)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.8" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="Saveur on X (placeholder link)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
+        <a href="#" aria-label="Saveur on Facebook (placeholder link)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M14 8h3V5h-3a4 4 0 0 0-4 4v3H7v3h3v6h3v-6h3l1-3h-4V9a1 1 0 0 1 1-1z"/></svg></a>
+      </div>
+    </div>
+    <div class="container site-footer__bottom">
+      <p>Saveur is a fictional concept restaurant — this site is an independent portfolio project.</p>
+      <p>&copy; <span id="year">2026</span> Saveur. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Sticky WhatsApp (mobile) -->
+  <a class="wa-fab" href="https://wa.me/2348000000000?text=Hello%20Saveur%2C%20I%27d%20like%20to%20place%20a%20takeaway%20order." target="_blank" rel="noopener" aria-label="Order on WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M8.8 8.6c.2-.5.5-.5.8-.5h.6c.2 0 .4 0 .6.5s.7 1.6.7 1.7c.1.2.1.3 0 .5-.3.6-.7.8-.5 1.1.7 1.2 1.6 1.9 2.8 2.5.3.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.2.4.4 0 .9-.7 1.9-1.5 2-.7.2-1.6.2-2.6-.3-2.2-.9-3.7-2.5-4.7-4.5-.5-1-.5-2 0-3.1z" fill="currentColor" stroke="none"/></svg>
+  </a>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close image viewer">&#215;</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous image">&#8249;</button>
+    <figure>
+      <img id="lightboxImg" src="" alt="">
+      <figcaption id="lightboxCap"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next image">&#8250;</button>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
